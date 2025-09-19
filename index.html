@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Time tracking dashboard</title>
+
+    <style>
+      body {
+        display: grid;
+        place-content: center;
+        place-items: center;
+        margin: 0px;
+        padding: 0px;
+        margin-left: 50px;
+        min-height: 100vh;
+        box-sizing: border-box;
+        background-color: white;
+      }
+      .container1 {
+        display: grid;
+        width: 1000px;
+        height: 700px;
+        grid-template-rows: repeat(2, 1fr);
+        grid-template-columns: repeat(4, 1fr);
+        background-color: rgb(7, 1, 27);
+        padding: 100px;
+        gap: 20px;
+        height: 500px;
+        position: relative;
+      }
+      .box1 {
+        background-color: rgb(2, 2, 71);
+        grid-column: 1/2;
+        grid-row: 1/3;
+        border-radius: 20px;
+      }
+      .box11 {
+        background-color: rgb(68, 0, 255);
+        height: 340px;
+        border-radius: 20px;
+        color: white;
+      }
+      .report {
+        font-size: 10px;
+        top: 220px;
+        left: 150px;
+        position: absolute;
+      }
+      .Jeremy {
+        font-size: 40px;
+        position: absolute;
+        top: 200px;
+        left: 150px;
+        font-weight: 10;
+      }
+      .photo {
+        width: 50px;
+        height: 50px;
+        position: absolute;
+        left: 150px;
+        top: 150px;
+        border: 3px solid white;
+        border-radius: 50%;
+      }
+      .daily {
+        position: absolute;
+        color: rgb(95, 95, 206);
+        top: 450px;
+        line-height: 40px;
+        left: 150px;
+      }
+      .daily:hover {
+        color: white;
+      }
+      .box2 {
+        background-color: orange;
+        grid-column: 2/3;
+        grid-row: 1/2;
+        border-radius: 20px;
+        overflow: hidden;
+
+        z-index: 1;
+      }
+      .box22 {
+        background-color: rgb(2, 2, 71);
+        z-index: 3;
+        border-radius: 20px;
+        height: 270px;
+        margin-top: -20px;
+      }
+      .box3 {
+        background-color: greenyellow;
+        grid-column: 2/3;
+        grid-row: 2/3;
+        border-radius: 20px;
+      }
+      .box33 {
+        background-color: rgb(2, 2, 71);
+        z-index: 0;
+        border-radius: 20px;
+        height: 190px;
+        margin-top: 50px;
+      }
+
+      .box4 {
+        background-color: aqua;
+        grid-column: 3/4;
+        grid-row: 1/2;
+        border-radius: 20px;
+      }
+      .box44 {
+        background-color: rgb(2, 2, 71);
+        z-index: 0;
+        border-radius: 20px;
+        height: 190px;
+        margin-top: 50px;
+      }
+      .box5 {
+        background-color: blueviolet;
+        grid-column: 3/4;
+        grid-row: 2/3;
+        border-radius: 20px;
+      }
+      .box55 {
+        background-color: rgb(2, 2, 71);
+        z-index: 0;
+        border-radius: 20px;
+        height: 190px;
+        margin-top: 50px;
+      }
+      .box6 {
+        background-color: rgb(214, 48, 76);
+        grid-column: 4/5;
+        grid-row: 1/2;
+        border-radius: 20px;
+      }
+      .box66 {
+        background-color: rgb(2, 2, 71);
+        z-index: 0;
+        border-radius: 20px;
+        height: 190px;
+        margin-top: 50px;
+      }
+      .box7 {
+        background-color: yellow;
+        grid-column: 4/5;
+        grid-row: 2/3;
+        border-radius: 20px;
+      }
+      .box77 {
+        background-color: rgb(2, 2, 71);
+        z-index: 0;
+        border-radius: 20px;
+        height: 190px;
+        margin-top: 50px;
+      }
+      .work {
+        color: white;
+        position: absolute;
+        left: 400px;
+        top: 150px;
+      }
+      .Exercise {
+        color: white;
+        position: absolute;
+        left: 400px;
+      }
+      .Play {
+        color: white;
+        position: absolute;
+        left: 650px;
+      }
+      .Social {
+        color: white;
+        position: absolute;
+        left: 650px;
+      }
+      .Study {
+        color: white;
+        position: absolute;
+        left: 900px;
+      }
+      .SelfCare {
+        color: white;
+        position: absolute;
+        left: 900px;
+      }
+      .q {
+        color: white;
+        font-size: 50px;
+        position: absolute;
+        left: 400px;
+      }
+      .qq {
+        font-size: 15px;
+        color: white;
+        position: absolute;
+        left: 400px;
+        top: 250px;
+      }
+      .w {
+        color: white;
+        font-size: 50px;
+        position: absolute;
+        left: 400px;
+      }
+      .ww {
+        font-size: 15px;
+        color: white;
+        position: absolute;
+        left: 400px;
+        top: 520px;
+      }
+      .e {
+        color: white;
+        font-size: 50px;
+        position: absolute;
+        left: 650px;
+      }
+      .ee {
+        font-size: 15px;
+        color: white;
+        position: absolute;
+        left: 650px;
+        top: 250px;
+      }
+      .r {
+        color: white;
+        font-size: 50px;
+        position: absolute;
+        left: 650px;
+      }
+      .rr {
+        font-size: 15px;
+        color: white;
+        position: absolute;
+        left: 650px;
+        top: 520px;
+      }
+      .t {
+        color: white;
+        font-size: 50px;
+        position: absolute;
+        left: 900px;
+      }
+      .tt {
+        font-size: 15px;
+        color: white;
+        position: absolute;
+        left: 900px;
+        top: 250px;
+      }
+      .y {
+        color: white;
+        font-size: 50px;
+        position: absolute;
+        left: 900px;
+      }
+      .yy {
+        font-size: 15px;
+        color: white;
+        position: absolute;
+        left: 900px;
+        top: 520px;
+      }
+      .bag {
+        margin-left: 150px;
+        margin-top: -10px;
+        /* position: relative; */
+        z-index: 2;
+        /* overflow: hidden; */
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container1">
+      <div class="box1">
+        <div class="box11">
+          <p class="report">Report for</p>
+          <p class="Jeremy">
+            Jeremy <br />
+            Robson
+          </p>
+          <img class="photo" src="images/image-jeremy.png" />
+          <p class="daily">
+            Daily<br />
+            Weekly<br />
+            Monthly
+          </p>
+        </div>
+      </div>
+      <div class="box2">
+        <img class="bag" src="images/icon-work.svg" />
+        <div class="box22">
+          <p class="work">Work</p>
+          <p class="q">32hrs</p>
+          <p class="qq">Last Week - 36hrs</p>
+        </div>
+      </div>
+      <div class="box3">
+        <div class="box33">
+          <p class="w">4hrs</p>
+          <p class="ww">Last Week - 5hrs</p>
+          <p class="Exercise">Exercise</p>
+        </div>
+      </div>
+      <div class="box4">
+        <div class="box44">
+          <p class="e">10hrs</p>
+          <p class="ee">Last Week - 10hrs</p>
+
+          <p class="Play">Play</p>
+        </div>
+      </div>
+      <div class="box5">
+        <div class="box55">
+          <p class="r">5hrs</p>
+          <p class="rr">Last Week - 5hrs</p>
+
+          <p class="Social">Social</p>
+        </div>
+      </div>
+      <div class="box6">
+        <div class="box66">
+          <p class="t">4hrs</p>
+          <p class="tt">Last Week - 4hrs</p>
+
+          <p class="Study">Study</p>
+        </div>
+      </div>
+      <div class="box7">
+        <div class="box77">
+          <p class="y">2hrs</p>
+          <p class="yy">Last Week - 2hrs</p>
+
+          <p class="SelfCare">SelfCare</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
